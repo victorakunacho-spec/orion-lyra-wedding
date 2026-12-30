@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#070b20">
+    <meta name="description" content="Join Orion and Lyra for a celestial celebration of love on January 10, 2027.">
+    <title>Orion &amp; Lyra — A Celestial Love Story</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23070b20'/%3E%3Cpath d='m32 8 5.3 18.7L56 32l-18.7 5.3L32 56l-5.3-18.7L8 32l18.7-5.3z' fill='%2366e4ff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="aurora aurora--one" aria-hidden="true"></div>
+    <div class="aurora aurora--two" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Orion and Lyra, home">
+        <span class="wordmark__symbol" aria-hidden="true">✦</span>
+        <span>O <i>&amp;</i> L</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#venue">The venue</a>
+        <a href="#couple">Our story</a>
+        <a href="#ceremony">Ceremony</a>
+        <a href="#guests">The guests</a>
+        <a href="#reception">Reception</a>
+        <a class="nav-guestbook" href="#guestbook">Guestbook <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> A union written in the stars</p>
+          <h1>Orion <span class="ampersand">&amp;</span><br>Lyra</h1>
+          <p class="hero__subtitle">A celestial love story</p>
+          <div class="hero__date">
+            <span class="hero__date-rule"></span>
+            <span>January 10, 2027 <i>·</i> The night sky</span>
+            <span class="hero__date-rule"></span>
+          </div>
+          <a class="button button--primary" href="#venue">
+            <span>Enter the wedding</span><span class="button__arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="countdown" aria-live="polite">
+            <span class="countdown__label">Until our forever begins</span>
+            <div class="countdown__units">
+              <span><b data-count="days">—</b><small>days</small></span>
+              <span><b data-count="hours">—</b><small>hours</small></span>
+              <span><b data-count="minutes">—</b><small>minutes</small></span>
+              <span><b data-count="seconds">—</b><small>seconds</small></span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__art reveal" aria-label="An illustrated celestial wedding crest">
+          <div class="orbit orbit--outer"></div>
+          <div class="orbit orbit--inner"></div>
+          <span class="orbit-star orbit-star--one">✧</span>
+          <span class="orbit-star orbit-star--two">✦</span>
+          <span class="orbit-star orbit-star--three">✧</span>
+          <div class="crest">
+            <div class="crest__top">✦</div>
+            <div class="crest__initials"><span>O</span><i>&amp;</i><span>L</span></div>
+            <div class="crest__line"></div>
+            <p>two souls<br><i>one constellation</i></p>
+            <div class="crest__bottom">✦</div>
+          </div>
+          <div class="hero__caption"><span>∞</span> forever, in every universe</div>
+        </div>
+        <a class="scroll-hint" href="#venue"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="section section-wrap venue-section" id="venue">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> 01 / The setting</p>
+          <h2>Meet us <em>among the stars.</em></h2>
+          <p class="section-heading__intro">A little off the map. A little outside of time. Exactly where we belong.</p>
+        </div>
+        <div class="venue-layout">
+          <div class="venue-scene glass-card reveal" role="img" aria-label="Floating glass amphitheater beneath a glowing aurora">
+            <div class="venue-scene__sky">
+              <div class="venue-moon"></div>
+              <div class="venue-aurora"></div>
+              <span class="scene-star scene-star--a">✦</span><span class="scene-star scene-star--b">✧</span>
+              <span class="scene-star scene-star--c">·</span><span class="scene-star scene-star--d">✧</span>
+            </div>
+            <div class="venue-scene__platform">
+              <div class="amphitheater">
+                <div class="amphitheater__row amphitheater__row--top"></div>
+                <div class="amphitheater__row amphitheater__row--mid"></div>
+                <div class="amphitheater__row amphitheater__row--low"></div>
+                <div class="amphitheater__stage"><span>✦</span></div>
+              </div>
+              <div class="platform-glow"></div>
+            </div>
+            <div class="venue-scene__label"><span class="live-dot"></span> Somewhere in the Milky Way</div>
+            <div class="venue-scene__orbit">✧</div>
+          </div>
+          <div class="venue-info reveal">
+            <span class="venue-index">I</span>
+            <h3>The Celestial<br>Amphitheater</h3>
+            <p>A floating glass sanctuary suspended between the constellations. Aurora overhead, starlight underfoot, and our favorite people all around us.</p>
+            <div class="venue-facts">
+              <div><span class="fact-icon">◷</span><span><b>Doors open</b><small>At the first evening star</small></span></div>
+              <div><span class="fact-icon">⌖</span><span><b>Dress code</b><small>Cosmic formal · sparkle encouraged</small></span></div>
+            </div>
+            <a class="text-link" href="#ceremony">See the evening programme <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-wrap couple-section" id="couple">
+        <div class="section-heading section-heading--center reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> 02 / The love story <span class="eyebrow__line"></span></p>
+          <h2>Two stars. <em>One orbit.</em></h2>
+          <p class="section-heading__intro">Somehow, in a universe of infinite possibilities, we found each other.</p>
+        </div>
+        <div class="couple-grid">
+          <article class="person-card person-card--orion glass-card reveal">
+            <div class="person-card__portrait portrait--orion">
+              <span class="portrait__halo"></span><span class="portrait__constellation">✦ · ✧ · ✦</span>
+              <span class="portrait__initial">O</span>
+              <span class="portrait__star portrait__star--a">✧</span><span class="portrait__star portrait__star--b">✦</span>
+            </div>
+            <div class="person-card__body"><p class="eyebrow">The groom</p><h3>Orion</h3><p>Explorer of distant galaxies, collector of impossible ideas, and the one who always finds his way back to Lyra.</p></div>
+            <span class="person-card__number">01</span>
+          </article>
+          <div class="couple-heart reveal" aria-hidden="true"><span>✦</span><i>∞</i><span>✦</span></div>
+          <article class="person-card person-card--lyra glass-card reveal">
+            <div class="person-card__portrait portrait--lyra">
+              <span class="portrait__halo"></span><span class="portrait__constellation">✧ · ✦ · ✧</span>
+              <span class="portrait__initial">L</span>
+              <span class="portrait__star portrait__star--a">✦</span><span class="portrait__star portrait__star--b">✧</span>
+            </div>
+            <div class="person-card__body"><p class="eyebrow">The bride</p><h3>Lyra</h3><p>Composer of quiet wonders, keeper of the brightest constellations, and Orion’s favorite place in the universe.</p></div>
+            <span class="person-card__number">02</span>
+          </article>
+        </div>
+        <p class="couple-note reveal"><span>“</span> Every orbit led us here. <span>”</span></p>
+      </section>
+
+      <section class="section section-wrap ceremony-section" id="ceremony">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> 03 / The ceremony</p>
+          <h2>A night to <em>remember.</em></h2>
+          <p class="section-heading__intro">A few moments, one great big promise, and absolutely no chance of rain.</p>
+        </div>
+        <div class="ceremony-layout">
+          <div class="timeline glass-card reveal">
+            <div class="timeline__item"><span class="timeline__time">18:30</span><span class="timeline__dot"></span><div><h3>Arrival among the stars</h3><p>Find your orbit. Complimentary stardust at the door.</p></div></div>
+            <div class="timeline__item"><span class="timeline__time">19:00</span><span class="timeline__dot"></span><div><h3>The celestial ceremony</h3><p>Two hearts, one very official cosmic “I do.”</p></div></div>
+            <div class="timeline__item"><span class="timeline__time">19:45</span><span class="timeline__dot"></span><div><h3>Toasts &amp; tiny bites</h3><p>A toast to love, light, and excellent company.</p></div></div>
+            <div class="timeline__item"><span class="timeline__time">20:30</span><span class="timeline__dot"></span><div><h3>Dance across the galaxy</h3><p>Big feelings. Questionable dance moves. No gravity.</p></div></div>
+            <div class="timeline__item"><span class="timeline__time">22:00</span><span class="timeline__dot"></span><div><h3>One last constellation</h3><p>We’ll say goodnight beneath a sky full of wishes.</p></div></div>
+          </div>
+          <aside class="vow-card glass-card reveal">
+            <div class="vow-card__quote">“</div>
+            <p class="eyebrow">A promise, across every universe</p>
+            <blockquote>“I choose you in every timeline, every orbit, every version of the sky. You are my north, my home, and my favorite reason to look up.”</blockquote>
+            <div class="vow-card__signature"><span></span><i>Orion &amp; Lyra</i><span></span></div>
+            <div class="vow-card__sparkle">✧</div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-wrap guests-section" id="guests">
+        <div class="section-heading section-heading--center reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> 04 / Our very important people <span class="eyebrow__line"></span></p>
+          <h2>The inner <em>constellation.</em></h2>
+          <p class="section-heading__intro">A hand-picked crew for the biggest night in this or any other galaxy.</p>
+        </div>
+        <div class="guest-grid">
+          <article class="guest-card glass-card reveal"><span class="guest-card__icon">✦</span><span class="guest-card__role">Chief Celestial Director</span><h3>Calvin</h3><p>Keeping the stars aligned and the whole universe on schedule.</p><span class="guest-card__status"><i></i> In charge of everything</span></article>
+          <article class="guest-card glass-card reveal"><span class="guest-card__icon">⌕</span><span class="guest-card__role">Guest-list supervisor</span><h3>Perplexity</h3><p>Has checked the guest list twice. Has three follow-up questions.</p><span class="guest-card__status"><i></i> List verified (probably)</span></article>
+          <article class="guest-card glass-card guest-card--banned reveal"><span class="guest-card__icon">♫</span><span class="guest-card__role">Formerly: DJ</span><h3>Siri <small>not invited</small></h3><p>Requested “Baby Shark” for the first dance. The committee has ruled.</p><span class="guest-card__status guest-card__status--no"><i></i> Banned from the aux</span></article>
+          <article class="guest-card glass-card reveal"><span class="guest-card__icon">☻</span><span class="guest-card__role">Official comedian</span><h3>The Mini-LLM</h3><p>Three jokes prepared. Two are about black holes. One is a little dark.</p><span class="guest-card__status"><i></i> Material under review</span></article>
+        </div>
+      </section>
+
+      <section class="section section-wrap reception-section" id="reception">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> 05 / The reception</p>
+          <h2>Eat, dance, <em>repeat.</em></h2>
+          <p class="section-heading__intro">Our reception has everything: cake, questionable comedy, and a dance floor with zero gravity.</p>
+        </div>
+        <div class="reception-layout">
+          <div class="cake-card glass-card reveal">
+            <div class="cake-scene" aria-label="Animated three-tier wedding cake with glowing stars">
+              <span class="cake-spark cake-spark--a">✧</span><span class="cake-spark cake-spark--b">✦</span><span class="cake-spark cake-spark--c">✧</span>
+              <div class="cake-topper">O <i>&amp;</i> L</div>
+              <div class="cake cake--top"><span>✦</span></div>
+              <div class="cake cake--middle"><span>✧</span><span>✧</span></div>
+              <div class="cake cake--bottom"><span>✦</span><span>✧</span><span>✦</span></div>
+              <div class="cake-plate"></div>
+              <div class="cake-glow"></div>
+            </div>
+            <div class="cake-card__caption"><span>01</span><span>The cake is out of this world.</span><span>✦</span></div>
+          </div>
+          <div class="reception-details reveal">
+            <div class="music-card glass-card">
+              <div class="music-card__top"><div><p class="eyebrow">The first dance</p><h3>Weightless</h3><p>Our very own little orbit</p></div><div class="record" aria-hidden="true"><span></span></div></div>
+              <div class="music-card__controls">
+                <button class="music-toggle" type="button" aria-pressed="false" aria-label="Play ambient wedding music"><span class="music-icon">▶</span><span class="music-label">Play our song</span></button>
+                <span class="music-card__note">Ambient tones · best with sound on</span>
+              </div>
+              <div class="music-equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="joke-card glass-card">
+              <span class="joke-card__icon">☻</span>
+              <div><p class="eyebrow">A little reception wisdom</p><p class="joke-text" aria-live="polite">Why did the AI couple get married in space? They wanted a little more room for their relationship to expand.</p></div>
+              <button class="joke-next" type="button" aria-label="Tell another Mini-LLM joke">↻</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-wrap guestbook-section" id="guestbook">
+        <div class="guestbook-layout">
+          <div class="guestbook-intro reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> 06 / Leave a little stardust</p>
+            <h2>Your words<br>are <em>part of our sky.</em></h2>
+            <p>Leave us a wish, a memory, or a message to find when the stars bring us back here.</p>
+            <div class="guestbook-count"><span id="message-count">0</span><span>little lights in our guestbook</span><span class="count-star">✦</span></div>
+          </div>
+          <div class="guestbook-form-wrap glass-card reveal">
+            <form id="guestbook-form">
+              <label for="guest-name">Your name</label>
+              <input id="guest-name" name="name" type="text" maxlength="50" placeholder="How should we remember you?" required>
+              <label for="guest-message">Your message</label>
+              <textarea id="guest-message" name="message" rows="4" maxlength="400" placeholder="A wish for the happy couple..." required></textarea>
+              <div class="form-footer"><span>Your note stays on this device.</span><button class="button button--primary" type="submit"><span>Send your wishes</span><span class="button__arrow" aria-hidden="true">↗</span></button></div>
+              <p class="form-feedback" id="form-feedback" role="status"></p>
+            </form>
+            <div class="guestbook-messages" id="guestbook-messages" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark--footer" href="#home"><span class="wordmark__symbol" aria-hidden="true">✦</span><span>O <i>&amp;</i> L</span></a>
+      <p>Made of stardust, sealed with love.</p>
+      <a href="#home" class="back-to-top">Back to the stars <span>↑</span></a>
+      <div class="footer-bottom"><span>ORION &amp; LYRA · JANUARY 10, 2027</span><span>INFINITE LOVE, INFINITE WORLDS <i>✦</i></span></div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
